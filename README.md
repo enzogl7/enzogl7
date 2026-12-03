@@ -10,9 +10,7 @@
 <ul>
   <li><strong>Enterprise Systems:</strong> Working on the evolution of a platform used by 280+ Real Estate Registries and 6,000+ users, developing features, integrations, and performance improvements.</li>
   <li><strong>Backend Engineering:</strong> Java, Spring Boot, REST APIs, PostgreSQL, and system integrations, with experience in production environments and code reviews.</li>
-  <li><strong>Performance:</strong> Optimized critical database queries from 35–40 seconds to 2–3 seconds in a previous project.</li>
   <li><strong>Independent Products:</strong> Building and maintaining products end to end, including StatsCounter, an independent streaming tool with 16,000+ widgets created.</li>
-  <li><strong>Infrastructure & DevOps:</strong> AWS, Docker, GitHub Actions, and CI/CD pipelines.</li>
   <li><strong>Education:</strong> B.Sc. in Systems Analysis and Development (in progress).</li>
 </ul>
 
@@ -36,7 +34,7 @@
 
 <p>
   A streaming tool that brings customizable statistics, counters, timers, and interactive widgets to OBS and other streaming platforms.
-  <br/><br/>
+  <br/>
 </p>
 
 <h3>
@@ -44,8 +42,8 @@
 </h3>
 
 <p>
-  A personal book collection platform designed to organize books and keep track of reading progress.
-  <br/><br/>
+  A personal book collection platform designed to organize books and keep track of reading progress.<br/>
+  <br/>
 </p>
 
 <h3>
@@ -54,17 +52,7 @@
 
 <p>
   A browser extension that blocks GTA VI spoilers across social media platforms, helping users browse without unwanted spoilers.
-  <br/><br/>
-</p>
-
-<h2 align="left">My Reading Shelf</h2>
-
-<p align="left">
-  A collection of books I'm reading, have read, and plan to read, mostly focused on software engineering, architecture, and technology.
-  <br/><br/>
-  <a href="https://shelfie.page/enzo" target="_blank">
-    Explore my shelf on Shelfie →
-  </a>
+  <br/>
 </p>
 
 <h2 align="left">Tech Stack</h2>
